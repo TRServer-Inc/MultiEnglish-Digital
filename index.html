@@ -7,6 +7,7 @@
   <title>MultiEnglish Digital</title>
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="media-map.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -20,7 +21,6 @@
       <input id="pdf-file" type="file" accept="application/pdf">
     </div>
   </header>
-
   <main class="layout">
     <section class="reader-panel" aria-label="Kitap görüntüleyici">
       <div class="reader-toolbar">
@@ -38,12 +38,9 @@
         <p>MultiEnglish PDF dosyanı seçerek kitabı açabilirsin. PDF dosyası bu siteye yüklenmez; tarayıcında açılır.</p>
         <label class="primary-button" for="pdf-file">PDF dosyasını seç</label>
       </div>
-      <div id="canvas-wrap" class="canvas-wrap" hidden>
-        <canvas id="pdf-canvas"></canvas>
-      </div>
+      <div id="canvas-wrap" class="canvas-wrap" hidden><canvas id="pdf-canvas"></canvas></div>
       <p id="status" class="status" role="status">Kitap dosyası bekleniyor.</p>
     </section>
-
     <aside class="media-panel">
       <div class="panel-heading">
         <span class="eyebrow">MULTIMEDIA</span>
