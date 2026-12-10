@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>MultiEnglish Digital</title>
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="5. sınıf MultiEnglish kitabı için sayfaya bağlı dinleme kayıtları ve dijital hikâyeler.">
+  <title>MultiEnglish Digital · 5. Sınıf</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://drive.google.com">
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
   <script src="media-map.js" defer></script>
@@ -17,44 +20,57 @@
       <span>MultiEnglish <b>Digital</b></span>
     </a>
     <div class="top-actions">
-      <label class="upload-button" for="pdf-file">Kitabı aç</label>
+      <label class="upload-button" for="pdf-file"><span aria-hidden="true">＋</span> Kitabı aç</label>
       <input id="pdf-file" type="file" accept="application/pdf">
     </div>
   </header>
+
   <main class="layout">
     <section class="reader-panel" aria-label="Kitap görüntüleyici">
       <div class="reader-toolbar">
         <button id="prev-page" class="icon-button" type="button" aria-label="Önceki sayfa">‹</button>
-        <span class="page-indicator"><span id="page-num">0</span> / <span id="page-count">0</span></span>
+        <span class="page-indicator"><span id="page-num">0</span><span class="page-separator">/</span><span id="page-count">0</span></span>
         <button id="next-page" class="icon-button" type="button" aria-label="Sonraki sayfa">›</button>
         <span class="toolbar-spacer"></span>
         <button id="zoom-out" class="icon-button" type="button" aria-label="Uzaklaştır">−</button>
         <span id="zoom-label">100%</span>
-        <button id="zoom-in" class="icon-button" type="button" aria-label="Yakınlaştır">+</button>
+        <button id="zoom-in" class="icon-button" type="button" aria-label="Yakınlaştır">＋</button>
       </div>
+
       <div id="empty-state" class="empty-state">
-        <div class="book-icon">▤</div>
+        <div class="book-icon" aria-hidden="true">▤</div>
+        <span class="eyebrow">YEAR 5 · A2</span>
         <h1>İngilizce kitabın burada</h1>
-        <p>MultiEnglish PDF dosyanı seçerek kitabı açabilirsin. PDF dosyası bu siteye yüklenmez; tarayıcında açılır.</p>
+        <p>MultiEnglish PDF dosyanı seç. Kitap tarayıcında açılır; dosyan GitHub'a veya bu siteye yüklenmez.</p>
         <label class="primary-button" for="pdf-file">PDF dosyasını seç</label>
+        <p class="privacy-note">En iyi deneyim için kitabın PDF dosyasını cihazında hazır bulundur.</p>
       </div>
-      <div id="canvas-wrap" class="canvas-wrap" hidden><canvas id="pdf-canvas"></canvas></div>
-      <p id="status" class="status" role="status">Kitap dosyası bekleniyor.</p>
+
+      <div id="canvas-wrap" class="canvas-wrap" hidden>
+        <canvas id="pdf-canvas"></canvas>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">Kitap dosyası bekleniyor.</p>
     </section>
-    <aside class="media-panel">
+
+    <aside class="media-panel" aria-label="Sayfaya bağlı dinleme ve dijital hikâyeler">
       <div class="panel-heading">
         <span class="eyebrow">MULTIMEDIA</span>
         <h2>Dinleme ve dijital hikâye</h2>
+        <p class="panel-subtitle">Kitapta ilerledikçe ilgili ses veya hikâye burada açılır.</p>
       </div>
+
       <div id="media-empty" class="media-empty">
-        <span class="media-symbol">♫</span>
+        <span class="media-symbol" aria-hidden="true">♫</span>
         <h3>Bu sayfada medya yok</h3>
-        <p>Dinleme veya dijital hikâye içeriği olan sayfalarda oynatıcı burada görünecek.</p>
+        <p>Bu sayfada dinleme veya dijital hikâye bulunmuyor.</p>
       </div>
       <div id="media-content" hidden></div>
-      <div class="media-note">Medya oynatıcıları yalnızca ilgili sayfa için tanımlanmış içerik olduğunda gösterilir.</div>
+      <div class="media-note">
+        Sesler ve videolar dış bağlantılardan oynatılır. Dosyalar bu projeye kopyalanmaz.
+      </div>
     </aside>
   </main>
-  <footer>MultiEnglish Digital <span>•</span> Kişisel çalışma görüntüleyicisi</footer>
+
+  <footer>MultiEnglish Digital <span>•</span> 5. Sınıf çalışma alanı</footer>
 </body>
 </html>
