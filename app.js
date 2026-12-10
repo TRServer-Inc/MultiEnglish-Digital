@@ -117,7 +117,7 @@
       canvas.width = Math.floor(viewport.width * outputScale);
       canvas.height = Math.floor(viewport.height * outputScale);
       canvas.style.width = Math.floor(viewport.width) + "px";
-      canvas.style.height = Math.floor(viewport.height) + "px";
+      canvas.style.height = "auto";
 
       renderTask = page.render({
         canvasContext: ctx,
@@ -183,7 +183,7 @@
       pdf = await loadingTask.promise;
 
       pageNumber = 1;
-      scale = Math.min(1, 1100 / (window.innerWidth * 0.9));
+      scale = 1;
       $("zoom-label").textContent = Math.round(scale * 100) + "%";
       await renderPage(pageNumber);
     } catch (error) {
