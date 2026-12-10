@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>MultiEnglish Digital</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="MultiEnglish Digital ana sayfa">
+      <span class="brand-mark">M</span>
+      <span>MultiEnglish <b>Digital</b></span>
+    </a>
+    <div class="top-actions">
+      <label class="upload-button" for="pdf-file">Kitabı aç</label>
+      <input id="pdf-file" type="file" accept="application/pdf">
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="reader-panel" aria-label="Kitap görüntüleyici">
+      <div class="reader-toolbar">
+        <button id="prev-page" class="icon-button" type="button" aria-label="Önceki sayfa">‹</button>
+        <span class="page-indicator"><span id="page-num">0</span> / <span id="page-count">0</span></span>
+        <button id="next-page" class="icon-button" type="button" aria-label="Sonraki sayfa">›</button>
+        <span class="toolbar-spacer"></span>
+        <button id="zoom-out" class="icon-button" type="button" aria-label="Uzaklaştır">−</button>
+        <span id="zoom-label">100%</span>
+        <button id="zoom-in" class="icon-button" type="button" aria-label="Yakınlaştır">+</button>
+      </div>
+      <div id="empty-state" class="empty-state">
+        <div class="book-icon">▤</div>
+        <h1>İngilizce kitabın burada</h1>
+        <p>MultiEnglish PDF dosyanı seçerek kitabı açabilirsin. PDF dosyası bu siteye yüklenmez; tarayıcında açılır.</p>
+        <label class="primary-button" for="pdf-file">PDF dosyasını seç</label>
+      </div>
+      <div id="canvas-wrap" class="canvas-wrap" hidden>
+        <canvas id="pdf-canvas"></canvas>
+      </div>
+      <p id="status" class="status" role="status">Kitap dosyası bekleniyor.</p>
+    </section>
+
+    <aside class="media-panel">
+      <div class="panel-heading">
+        <span class="eyebrow">MULTIMEDIA</span>
+        <h2>Dinleme ve dijital hikâye</h2>
+      </div>
+      <div id="media-empty" class="media-empty">
+        <span class="media-symbol">♫</span>
+        <h3>Bu sayfada medya yok</h3>
+        <p>Dinleme veya dijital hikâye içeriği olan sayfalarda oynatıcı burada görünecek.</p>
+      </div>
+      <div id="media-content" hidden></div>
+      <div class="media-note">Medya oynatıcıları yalnızca ilgili sayfa için tanımlanmış içerik olduğunda gösterilir.</div>
+    </aside>
+  </main>
+  <footer>MultiEnglish Digital <span>•</span> Kişisel çalışma görüntüleyicisi</footer>
+</body>
+</html>
