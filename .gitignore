@@ -1,0 +1,9 @@
+# Telifli ders kitabı ve medya dosyalarını depoya ekleme
+*.pdf
+*.mp3
+*.mp4
+*.wav
+*.m4a
+/media/
+.DS_Store
+Thumbs.db
