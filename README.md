@@ -1,25 +1,31 @@
 # MultiEnglish Digital
 
-MultiEnglish Year 5 için tarayıcı tabanlı kişisel çalışma görüntüleyicisi.
+5. sınıf MultiEnglish Student's Book 1 için tarayıcı tabanlı PDF okuyucu ve sayfaya bağlı medya oynatıcısı.
 
 ## Özellikler
-- PDF.js ile yerel PDF görüntüleme
+- PDF.js ile cihazdaki PDF'yi tarayıcıda görüntüleme
 - Sayfa ileri/geri ve yakınlaştırma
-- Sayfaya göre ses veya dijital hikâye oynatıcıları
-- PDF dosyası tarayıcıda açılır; sunucuya yüklenmez
+- Kitabın ilgili sayfalarında Google Drive üzerinden dinleme ve dijital hikâye oynatma
+- Telefon ve bilgisayara uyumlu arayüz
+- PDF, MP3 ve MP4 dosyaları bu depoya kopyalanmaz
 
-## Çalıştırma
-Bir yerel web sunucusu üzerinden açın (ör. VS Code Live Server). PDF dosyasını **Kitabı aç** düğmesiyle seçin.
+## Kullanım
+1. Siteyi aç.
+2. **Kitabı aç** düğmesine bas.
+3. Cihazındaki `ingilizce5-1dkckl.pdf` dosyasını seç.
+4. Kitapta sayfa değiştirdikçe o sayfaya eşlenmiş medya sağ panelde görünür.
 
-## Medya eşlemesi
-```js
-window.MULTI_ENGLISH_MEDIA = {
-  "46": [{ type: "video", title: "Digital Story", src: "https://example.com/story.mp4" }],
-  "48": [{ type: "audio", title: "Listening", src: "https://example.com/listening.mp3" }]
-};
-```
+PDF dosyası yalnızca tarayıcıda açılır; siteye yüklenmez. Dosyayı GitHub deposuna ekleme.
 
-Desteklenen türler: `audio`, `video`, `link`. Sayfa numarası PDF içindeki gerçek sayfa numarasıdır. Eşlemeler `media-map.js` dosyasında tutulur.
+## Medya kapsamı
+Şu an bağlantısı doğrulanabilen içerikler Theme 1–4 için eşlenmiştir. 5–8. temalar, ayrıca Theme 1–4 içindeki eksik track'ler için aynı MultiEnglish kitabına ait doğrulanmış medya bağlantısı bulunmadığı için sahte veya başka kitaptan bağlantı eklenmemiştir.
 
-## Telif notu
-Ders kitabı PDF'sini veya telifli ses/video dosyalarını bu depoya yüklemeyin ya da herkese açık şekilde dağıtmayın. Yalnızca kullanma ve yayınlama izniniz olan medya bağlantılarını ekleyin.
+Medya bağlantılarının kaynak listesi:
+- [5. Sınıf ÇYDEM Multi English Ses Dosyaları](https://www.cagataydernek.com/ingilizce/5-sinif-cydem-multi-english-ses-dosyalari/)
+- [ÇYDEM 5. Sınıf İngilizce Dinleme Metinleri](https://www.ingilizcedilbilgisi.net/-cydem-5-sinif-ingilizce-dinleme-metinleri/)
+
+## Yerel geliştirme
+Bir yerel web sunucusuyla çalıştır (ör. VS Code Live Server). `index.html` dosyasını doğrudan çift tıklayarak açmak yerine yerel sunucu kullan.
+
+## GitHub Pages
+Repository **public** olduğunda GitHub Free ile Pages kullanılabilir. Depo şu an private olduğu için GitHub Free üzerinde Pages yayınlaması başlatılamaz. Depoyu herkese açık yapmadan önce içinde PDF veya telifli medya dosyası olmadığını kontrol et. Yayınlamak için repository Settings → Pages → Build and deployment → Source bölümünde **GitHub Actions** seç.
